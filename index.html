@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech School - منصة التعلم التقني</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Button -->
+    <button id="darkModeToggle" class="dark-mode-toggle" title="تبديل وضع الليل">
+        <i class="fas fa-moon"></i>
+        <span class="toggle-text">وضع الليل</span>
+    </button>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>Tech School</h1>
+                    <p class="tagline">منصة التعلم التقني باللغة العربية</p>
+                </a>
+            </div>
+            
+            <nav id="nav">
+                <ul>
+                    <li class="current"><a href="index.html">الرئيسية</a></li>
+                    <li><a href="#masar">المسارات</a></li>
+                    <li><a href="#experience">آراء الطلاب</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h2>انطلق الآن وأظهر إبداعك التقني</h2>
+            <p>أول منصة عربية لتعليم المسارات التقنية بشكل مجاني ومنظم</p>
+            <div class="hero-buttons">
+                <a href="#masar" class="button large">ابدأ التعلم الآن</a>
+                <a href="#experience" class="button alt large">آراء الطلاب</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="masar" class="section">
+        <div class="container">
+            <h2 class="section-title">المسارات التدريبية</h2>
+            <p class="section-subtitle">اختر مسارك التقني وابدأ رحلة التعلم</p>
+            
+            <div class="grid">
+                <!-- بطاقة 1 -->
+                <a href="#" class="card-link">
+                    <article class="card">
+                        <div class="badge">
+                            <span class="level">1</span>
+                            <span>مستوى مبتدئ</span>
+                        </div>
+                        <div class="banner">
+                            <div class="banner-overlay"></div>
+                            <div class="course-category">تطوير الويب</div>
+                        </div>
+                        <div class="content">
+                            <h3 class="course-title">مسار تطوير الواجهات الأمامية</h3>
+                            <p class="course-desc">تعلم HTML, CSS, JavaScript لبناء مواقع ويب تفاعلية وجذابة</p>
+                            <div class="meta-line">
+                                <div class="meta-left">
+                                    <div class="avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="instructor">أحمد محمود</div>
+                                </div>
+                                <div class="duration">
+                                    <i class="far fa-clock"></i>
+                                    <span>28 ساعة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+                
+                <!-- بطاقة 2 -->
+                <a href="#" class="card-link">
+                    <article class="card">
+                        <div class="badge">
+                            <span class="level">2</span>
+                            <span>مستوى متوسط</span>
+                        </div>
+                        <div class="banner">
+                            <div class="banner-overlay"></div>
+                            <div class="course-category">تطوير الويب</div>
+                        </div>
+                        <div class="content">
+                            <h3 class="course-title">مسار تطوير الواجهات الخلفية</h3>
+                            <p class="course-desc">تعلم Node.js وقواعد البيانات لبناء تطبيقات ويب متكاملة</p>
+                            <div class="meta-line">
+                                <div class="meta-left">
+                                    <div class="avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="instructor">سارة خالد</div>
+                                </div>
+                                <div class="duration">
+                                    <i class="far fa-clock"></i>
+                                    <span>36 ساعة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+                
+                <!-- بطاقة 3 -->
+                <a href="#" class="card-link">
+                    <article class="card">
+                        <div class="badge">
+                            <span class="level">1</span>
+                            <span>مستوى مبتدئ</span>
+                        </div>
+                        <div class="banner">
+                            <div class="banner-overlay"></div>
+                            <div class="course-category">تصميم</div>
+                        </div>
+                        <div class="content">
+                            <h3 class="course-title">مسار UI/UX تصميم تجربة المستخدم</h3>
+                            <p class="course-desc">تعلم تصميم واجهات المستخدم وتجربة المستخدم من الصفر</p>
+                            <div class="meta-line">
+                                <div class="meta-left">
+                                    <div class="avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="instructor">محمد علي</div>
+                                </div>
+                                <div class="duration">
+                                    <i class="far fa-clock"></i>
+                                    <span>24 ساعة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+                
+                <!-- بطاقة 4 -->
+                <a href="#" class="card-link">
+                    <article class="card">
+                        <div class="badge">
+                            <span class="level">3</span>
+                            <span>مستوى متقدم</span>
+                        </div>
+                        <div class="banner">
+                            <div class="banner-overlay"></div>
+                            <div class="course-category">الذكاء الاصطناعي</div>
+                        </div>
+                        <div class="content">
+                            <h3 class="course-title">مسار الذكاء الاصطناعي</h3>
+                            <p class="course-desc">تعلم أساسيات الذكاء الاصطناعي وتعلم الآلة</p>
+                            <div class="meta-line">
+                                <div class="meta-left">
+                                    <div class="avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="instructor">نورا أحمد</div>
+                                </div>
+                                <div class="duration">
+                                    <i class="far fa-clock"></i>
+                                    <span>42 ساعة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <h2 class="section-title">آراء الطلاب في منصتنا</h2>
+            <p class="section-subtitle">تجارب حقيقية من طلابنا حول رحلة التعلم</p>
+            
+            <div class="experience">
+                <!-- آراء الطلاب - أول 3 مرئية -->
+                <div class="exp-box visible">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>علي عبدالمعطي</h3>
+                            <span class="date">منذ أسبوع</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        بصراحة المنصة فرقت معايا جدًا… كنت تايه ومش عارف أبدأ منين،
+                        لكن الكورسات عندكو مترتبة وواضحة. قدرت أخش عالمجال من غير ما ألف كتير.
+                    </p>
+                </div>
+                
+                <div class="exp-box visible">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>مي وليد</h3>
+                            <span class="date">منذ 3 أيام</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        عاجبني جدًا أسلوب الشرح وخفة الدم. حسّيت إني بفهم مش بحفظ.
+                        وفعلاً عملت أول Landing Page بعد أسبوع واحد.
+                    </p>
+                </div>
+                
+                <div class="exp-box visible">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>يوسف عبدالعزيز</h3>
+                            <span class="date">منذ يومين</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        كنت فاكر البرمجة صعبة، بس طريقة عرض المحتوى عندكم خلت الموضوع أسهل بكتير.
+                        شكراً بجد يا شباب.
+                    </p>
+                </div>
+                
+                <!-- آراء إضافية مخفية في البداية -->
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>سامية راشد</h3>
+                            <span class="date">منذ 5 أيام</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        الدروس عملية جدًا والتمارين مفيدة. أفضل شيء هو دعم المجتمع، دائماً تلاقي إجابة على أسئلتك.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>خالد سعيد</h3>
+                            <span class="date">منذ أسبوعين</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        بعد إنهائي للمسار قدرت أحصل على وظيفة في شركة محلية. الشكر لكم على المحتوى الرائع!
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>فاطمة حسن</h3>
+                            <span class="date">منذ شهر</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        كأم، كان الوقت ضيقًا لدي، لكن الدروس القصيرة والمركزة ساعدتني في التعلم بفعالية.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>محمود كمال</h3>
+                            <span class="date">منذ 3 أسابيع</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        جودة الفيديوهات ممتازة وطريقة الشرح واضحة وسلسة. أنصح أي شخص يريد دخول المجال التقني.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>لينا عبدالله</h3>
+                            <span class="date">منذ 4 أيام</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        الدعم الفني سريع الاستجابة والمشرفين دائمًا متواجدين للإجابة على الاستفسارات.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>طارق محمد</h3>
+                            <span class="date">منذ أسبوع</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        محتوى غني وشامل، ما يحتاج تروح على عشرين موقع علشان تتعلم مجال واحد.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>ريم أحمد</h3>
+                            <span class="date">منذ 6 أيام</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        التحديثات المستمرة للمحتوى تضمن أنك تتعلم أحدث التقنيات في السوق.
+                    </p>
+                </div>
+                
+                <div class="exp-box hidden">
+                    <div class="user-info">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div>
+                            <h3>أحمد وائل</h3>
+                            <span class="date">منذ أسبوعين</span>
+                        </div>
+                    </div>
+                    <p class="content">
+                        بدأت من الصفر ومع الوقت قدرت أعمل مشاريع حقيقية وأضيفها لملفي الشخصي.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="show-more-container">
+                <button id="showMoreBtn" class="button alt">
+                    <span class="btn-text">عرض المزيد من الآراء</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div id="reviewsCount" class="reviews-count">
+                    عرض <span id="visibleCount">3</span> من <span id="totalCount">10</span> رأي
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <p class="section-subtitle">نسعد بسماع رأيك أو استفسارك</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>العنوان</h3>
+                            <p>القاهرة، مصر</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@techschool.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>الهاتف</h3>
+                            <p>+20 123 456 7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social">
+                        <h3>تابعنا على وسائل التواصل</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">الاسم</label>
+                            <input type="text" id="name" placeholder="أدخل اسمك" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="button large">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Tech School</h2>
+                    <p>منصة التعلم التقني الأولى باللغة العربية</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="links-column">
+                        <h3>المسارات</h3>
+                        <ul>
+                            <li><a href="#">تطوير الويب</a></li>
+                            <li><a href="#">تطوير تطبيقات الهاتف</a></li>
+                            <li><a href="#">تصميم UI/UX</a></li>
+                            <li><a href="#">الذكاء الاصطناعي</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="links-column">
+                        <h3>المنصة</h3>
+                        <ul>
+                            <li><a href="#">عن المنصة</a></li>
+                            <li><a href="#">المدربون</a></li>
+                            <li><a href="#">الأسئلة الشائعة</a></li>
+                            <li><a href="#">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2023 Tech School</p>
+                <div class="dark-mode-info">
+                    <i class="fas fa-adjust"></i>
+                    <span>استخدم زر وضع الليل لتجربة أفضل</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+        const icon = darkModeToggle.querySelector('i');
+        const toggleText = darkModeToggle.querySelector('.toggle-text');
+        
+        // التحقق مما إذا كان وضع الظلام مفعلًا من قبل
+        const isDarkMode = localStorage.getItem('darkMode') === 'enabled';
+        
+        if (isDarkMode) {
+            enableDarkMode();
+        }
+        
+        darkModeToggle.addEventListener('click', () => {
+            if (body.classList.contains('dark-mode')) {
+                disableDarkMode();
+            } else {
+                enableDarkMode();
+            }
+        });
+        
+        function enableDarkMode() {
+            body.classList.add('dark-mode');
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+            toggleText.textContent = 'وضع النهار';
+            localStorage.setItem('darkMode', 'enabled');
+        }
+        
+        function disableDarkMode() {
+            body.classList.remove('dark-mode');
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+            toggleText.textContent = 'وضع الليل';
+            localStorage.setItem('darkMode', 'disabled');
+        }
+        
+        // عرض آراء الطلاب بشكل تدريجي
+        const showMoreBtn = document.getElementById('showMoreBtn');
+        const expBoxes = document.querySelectorAll('.exp-box');
+        const visibleCountEl = document.getElementById('visibleCount');
+        const totalCountEl = document.getElementById('totalCount');
+        const btnText = showMoreBtn.querySelector('.btn-text');
+        const btnIcon = showMoreBtn.querySelector('i');
+        
+        // عدد الآراء الكلي
+        const totalReviews = expBoxes.length;
+        totalCountEl.textContent = totalReviews;
+        
+        // عدد الآراء المرئية حاليًا
+        let visibleReviews = 3;
+        updateVisibleCount();
+        
+        // إظهار/إخفاء الأزرار بناءً على عدد الآراء
+        showMoreBtn.addEventListener('click', function() {
+            if (visibleReviews < totalReviews) {
+                // إظهار 3 آراء إضافية في كل مرة
+                const nextReviews = Math.min(visibleReviews + 3, totalReviews);
+                
+                // إظهار الآراء الإضافية
+                for (let i = visibleReviews; i < nextReviews; i++) {
+                    expBoxes[i].classList.remove('hidden');
+                    expBoxes[i].classList.add('visible');
+                }
+                
+                visibleReviews = nextReviews;
+                updateVisibleCount();
+                
+                // إذا تم عرض جميع الآراء، تغيير نص الزر
+                if (visibleReviews >= totalReviews) {
+                    btnText.textContent = 'عرض أقل';
+                    btnIcon.classList.remove('fa-chevron-down');
+                    btnIcon.classList.add('fa-chevron-up');
+                    showMoreBtn.classList.add('show-less');
+                }
+            } else {
+                // إخفاء جميع الآراء ما عدا أول 3
+                for (let i = 3; i < totalReviews; i++) {
+                    expBoxes[i].classList.remove('visible');
+                    expBoxes[i].classList.add('hidden');
+                }
+                
+                visibleReviews = 3;
+                updateVisibleCount();
+                
+                btnText.textContent = 'عرض المزيد من الآراء';
+                btnIcon.classList.remove('fa-chevron-up');
+                btnIcon.classList.add('fa-chevron-down');
+                showMoreBtn.classList.remove('show-less');
+                
+                // التمرير إلى قسم آراء الطلاب
+                document.getElementById('experience').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+        
+        function updateVisibleCount() {
+            visibleCountEl.textContent = visibleReviews;
+        }
+        
+        // تحسين نموذج الاتصال
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // هنا يمكنك إضافة كود إرسال النموذج
+            alert('تم إرسال رسالتك بنجاح! سنتواصل معك قريبًا.');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
